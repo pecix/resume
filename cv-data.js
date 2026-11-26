@@ -77,6 +77,18 @@ const cvData = {
         ]
       },
       {
+        role: "Wykładowca akademicki / Prowadzący ćwiczenia",
+        company: "Uniwersytet WSB Merito",
+        period: "2022 – 2024 (5 semestrów)",
+        location: "Polska",
+        projectBadge: "Dydaktyka akademicka",
+        description: "Prowadzenie zajęć praktycznych (ćwiczeń) dla studentów na dwóch kierunkach studiów: Informatyka oraz Multimedia i Grafika Komputerowa przez 5 semestrów.",
+        points: [
+          "Prowadzenie ćwiczeń na kierunkach: Informatyka oraz Multimedia i Grafika Komputerowa.",
+          "Realizowane przedmioty: Paradygmaty programowania, Narzędzia pracy front-end developera, Środowisko pracy developera, Tworzenie stron internetowych oraz Analiza danych."
+        ]
+      },
+      {
         role: "Technik Działu Finansowego",
         company: "Areszt Śledczy w Szczecinie",
         period: "2011 – 2019",
@@ -235,6 +247,18 @@ const cvData = {
           "Championed code reviews and clean code standards (SOLID, design patterns) across distributed teams.",
           "Co-authored technical specifications and software requirements in tight alignment with Product Owners and executive leadership.",
           "Implemented central identity management and security protocols (Keycloak, RBAC) for classified and protected data."
+        ]
+      },
+      {
+        role: "Academic Lecturer / Lab Instructor",
+        company: "WSB Merito University",
+        period: "2022 – 2024 (5 semesters)",
+        location: "Poland",
+        projectBadge: "Academic Teaching",
+        description: "Conducted practical lab classes for university students across two fields of study: Computer Science (Informatyka) and Multimedia & Computer Graphics over 5 semesters.",
+        points: [
+          "Taught practical classes for Computer Science and Multimedia & Computer Graphics students.",
+          "Subjects taught: Programming Paradigms, Front-end Developer Tools, Developer Work Environment, Web Development, and Data Analysis."
         ]
       },
       {
