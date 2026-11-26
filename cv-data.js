@@ -80,12 +80,15 @@ const cvData = {
         role: "Wykładowca akademicki / Prowadzący ćwiczenia",
         company: "Uniwersytet WSB Merito",
         period: "2022 – 2024 (5 semestrów)",
-        location: "Polska",
+        location: "Warszawa, Polska",
         projectBadge: "Dydaktyka akademicka",
-        description: "Prowadzenie zajęć praktycznych (ćwiczeń) dla studentów na dwóch kierunkach studiów: Informatyka oraz Multimedia i Grafika Komputerowa przez 5 semestrów.",
+        description: "Prowadzenie zajęć praktycznych (ćwiczeń) dla studentów na dwóch kierunkach studiów: Informatyka oraz Multimedia i Grafika Komputerowa przez 5 semestrów. Prowadzone przedmioty:",
         points: [
-          "Prowadzenie ćwiczeń na kierunkach: Informatyka oraz Multimedia i Grafika Komputerowa.",
-          "Realizowane przedmioty: Paradygmaty programowania, Narzędzia pracy front-end developera, Środowisko pracy developera, Tworzenie stron internetowych oraz Analiza danych."
+          "Paradygmaty programowania",
+          "Narzędzia pracy front-end developera",
+          "Środowisko pracy developera",
+          "Tworzenie stron internetowych",
+          "Analiza danych"
         ]
       },
       {
@@ -253,12 +256,15 @@ const cvData = {
         role: "Academic Lecturer / Lab Instructor",
         company: "WSB Merito University",
         period: "2022 – 2024 (5 semesters)",
-        location: "Poland",
+        location: "Warsaw, Poland",
         projectBadge: "Academic Teaching",
-        description: "Conducted practical lab classes for university students across two fields of study: Computer Science (Informatyka) and Multimedia & Computer Graphics over 5 semesters.",
+        description: "Conducted practical lab classes for university students across two fields of study: Computer Science (Informatyka) and Multimedia & Computer Graphics over 5 semesters. Subjects taught:",
         points: [
-          "Taught practical classes for Computer Science and Multimedia & Computer Graphics students.",
-          "Subjects taught: Programming Paradigms, Front-end Developer Tools, Developer Work Environment, Web Development, and Data Analysis."
+          "Programming Paradigms",
+          "Front-end Developer Tools",
+          "Developer Work Environment",
+          "Web Development",
+          "Data Analysis"
         ]
       },
       {
